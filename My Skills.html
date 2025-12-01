@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial scale=1.0" />
+        <title>My Skills / Nokuthula Bhengu</title>
+        <link rel="stylesheet" href="style.css" />
+        </head>
+        <body>
+            <header>
+                <nav>
+                    <h1 class="logo">NJ Bhengu</h1>
+                    <ul class="nav-link">
+                        <li><a href="HOME-P.html">Home</a></li>
+                        <li><a href="My Skills.html"
+                        class="active">Skills</a></li>
+                        <li><a href="My Projecs.html">Projects</a></li>
+                        <li><a href="Contacts.html">Contact</a> </li>
+                    </ul>
+                    </nav>
+                    </header>
+
+                    <section class="skills-section">
+                        <h2>My Skills</h2>
+                        <p class="intro">
+                            Here are some of the tehnical and creative skills i've developed through my work and studies.
+                        </p>
+
+                        <div class="skills-grid">
+                            <div class="skill-card">
+                                <h3> Web Developmet </h3>
+                                <p>Building responsive, modern websites using HTML, CSS, Python and JavaScript.</p>
+                            </div>
+
+
+                            <div class="skill-card">
+                                <h3>Responsive Design</h3>
+                                <p>Ensuring every website looks great on mobile, tablets, and desktop screens.</p>
+                            </div>
+
+                            <div class="skill-card">
+                                <h3>Web Design</h3>
+                                <p>Designing visually appealing layouts with a focus on user experience and simplicity.</p>
+                            </div>
+
+                            <div class="skill-card">
+                                <h3>Front-End Tools</h3>
+                                <p>Experienced with frameworks like Bootstrap and libraries like React for interactive designs.</p>
+                            </div>
+
+                            <div class="skill-card">
+                                <h3>Communication & Teamwork</h3>
+                                <p>Collaborating effectively with clients and teammates to bring ideas to life.</p>
+                            </div>
+
+                            <div class="skill-card">
+                                <h3>Problem Solving</h3>
+                                <p>Analytical thinker who enjoys troubleshooting and improving website performance.</p>
+                            </div>
+
+                        </div>
+                    </section>
+
+                    <footer>
+                        <p> &copy;2025 Nokuthula Bhengu. All rights reserved.</p>
+                    </footer>
+        </body>
+        </html>
+
+        <style>
+
+            /* ---------- Global Styles ---------- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background-color: #f8f9fb;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* ---------- Header & Navigation ---------- */
+header {
+  background-color: #111;
+  color: #fff;
+  padding: 20px 0;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+
+nav {
+  width: 90%;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-size: 1.5rem;
+  font-weight: 600;
+  letter-spacing: 1px;
+  color: palevioletred;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+}
+
+.nav-links li a {
+  text-decoration: none;
+  color: #333;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+.nav-links li a:hover,
+.nav-links li a.active {
+  color: #0077b6;
+}
+
+/* ---------- Skills Section ---------- */
+.skills-section {
+  width: 90%;
+  max-width: 1100px;
+  margin: 60px auto;
+  text-align: center;
+}
+
+.skills-section h2 {
+  font-size: 2.2rem;
+  margin-bottom: 10px;
+  color: #111;
+}
+
+.skills-section .intro {
+  color: #555;
+  margin-bottom: 40px;
+  font-size: 1.1rem;
+}
+
+/* ---------- Skills Grid ---------- */
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 25px;
+}
+
+.skill-card {
+  background: #fff;
+  border-radius: 12px;
+  padding: 25px 20px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.skill-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 8px 18px rgba(0,0,0,0.15);
+}
+
+.skill-card h3 {
+  color: palevioletred;
+  font-size: 1.3rem;
+  margin-bottom: 10px;
+}
+
+.skill-card p {
+  font-size: 0.95rem;
+  color: #444;
+}
+
+/* ---------- Footer ---------- */
+footer {
+  background-color: #111;
+  color: #fff;
+  text-align: center;
+  padding: 15px 0;
+  margin-top: 60px;
+  font-size: 0.9rem;
+}
+
+/* ---------- Responsive Design ---------- */
+@media (max-width: 768px) {
+  .nav-links {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  nav {
+    flex-direction: column;
+  }
+
+  .skills-section h2 {
+    font-size: 1.8rem;
+  }
+
+  .skills-section .intro {
+    font-size: 1rem;
+  }
+}
